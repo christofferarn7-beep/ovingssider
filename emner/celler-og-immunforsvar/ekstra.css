@@ -1,0 +1,30 @@
+/* Bare for emnet celler og immunforsvar: kroppstegningen, flokkimmunitet og petriskålen. */
+.bodysvg .torso{fill:#e6dff7;stroke:#a99bd0;stroke-width:2}
+.bodysvg .limb{fill:none;stroke:#e6dff7;stroke-width:24;stroke-linecap:round}
+.bodysvg .leg{fill:none;stroke:#e6dff7;stroke-width:28;stroke-linecap:round}
+.bodysvg .lung{fill:#f5c7d4;stroke:#d28aa0;stroke-width:1.5}
+.bodysvg .stomach{fill:#f8d9b6;stroke:#d28aa0;stroke-width:1.5}
+.bodysvg .gut{fill:none;stroke:#f1c592;stroke-width:7;stroke-linecap:round}
+.bodysvg .airway{fill:none;stroke:#d28aa0;stroke-width:4;stroke-linecap:round}
+.bodysvg .face{fill:#a99bd0}
+.bodysvg .facel{fill:none;stroke:#a99bd0;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.herd{display:grid;gap:18px;margin-top:14px}
+@media (min-width:900px){.herd{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start}}
+.herd-grid{background:var(--scope);border-radius:18px;padding:10px;border:1.5px solid var(--scope-edge)}
+.herd-grid svg{display:block;width:100%;height:auto}
+.p-s{fill:#d3cce3}
+.p-v{fill:#5b3cc4}
+.p-c{fill:#d3cce3;stroke:#c2255c;stroke-width:3}
+.p-i{fill:#e5484d}
+.p-r{fill:#f4aeb4}
+.p-c.p-i{fill:#e5484d}
+.p-c.p-r{fill:#f4aeb4}
+.petri{display:grid;gap:18px;margin-top:14px}
+@media (min-width:900px){.petri{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+.dish{max-width:420px;width:100%;margin:0 auto}
+.dish svg{display:block;width:100%;height:auto}
+.bac{transition:opacity .9s,transform .6s}
+.bac.dead{opacity:0}
+.bac.new{animation:grow .6s ease-out both}
+@keyframes grow{from{transform:scale(0)}to{transform:scale(1)}}
+.stepbtns{display:grid;gap:8px}
